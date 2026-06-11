@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="utf-8">
+    <title> Przykład użycia pętli </title>
+    <script language="JavaScript">
+        do {
+            l1_t_trz = parseFloat(prompt("podaj liczbe z zakresu <20;60>",""));
+            l2_t_trz = parseFloat(prompt("podaj liczbe z zakresu <20;60>",""));
+        } while (60 < l1_t_trz || l1_t_trz < 20 || (60 < l2_t_trz || l2_t_trz < 20));
+
+        pocz_trz = parseInt(prompt("Podaj wartość począttrzą wielkości tekstu",""));
+        tekst_trz = prompt("podaj dowolny tekst","");
+
+        if (l1_t_trz < l2_t_trz){
+            for (var i=pocz_trz; i<=100; i+=5){
+                document.write("<p style=\"font-size:"+i+"px; color: black;\"><br>"+tekst_trz+"<br></p>");
+            }
+        } else if (l2_t_trz < l1_t_trz){
+            for (var i=pocz_trz; i>=0; i-=5){
+                document.write("<p style=\"font-size:"+i+"px; color: black;\"><br>"+tekst_trz+"<br></p>");;
+            }
+        } else if (l2_t_trz == l1_t_trz) {
+            document.write("<p style=\"font-size:"+i+"px; color: black;\"><br>"+tekst_trz+"<br></p>");
+        }
+
+        document.write("<p style=\"font-size:"+i+"px; color: black;\"><br>"+tekst_trz+"<br></p>");
+    </script>
+</head>
+<body>
+</body>
+</html>
